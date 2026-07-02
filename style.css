@@ -1,0 +1,210 @@
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* VARIABLES */
+:root {
+    --bg-dark: #0f172a;
+    --bg-light: #020617;
+    --primary: #38bdf8;
+    --secondary: #6366f1;
+    --card-bg: #020617;
+    --text-main: #e5e7eb;
+    --text-muted: #94a3b8;
+    --border-glow: rgba(56, 189, 248, 0.5);
+}
+
+/* BODY */
+body {
+    font-family: 'Segoe UI', 'Poppins', sans-serif;
+    background: radial-gradient(circle at top, #ffffff, #000);
+    color: var(--text-main);
+    min-height: 100vh;
+}
+
+/* HEADER */
+header {
+    background: linear-gradient(135deg, #020617, #020617);
+    border-bottom: 1px solid rgba(56, 189, 248, 0.2);
+    padding: 40px 20px;
+    text-align: center;
+}
+p {background: linear-gradient(135deg, #020617, #020617);
+    border-bottom: 1px solid rgba(56, 189, 248, 0.2);
+    padding: 40px 20px;
+    text-align: center;}
+    
+header h1 {
+    font-size: 2.6rem;
+    letter-spacing: 2px;
+    color: var(--primary);
+    text-shadow: 0 0 20px rgba(56, 189, 248, 0.6);
+}
+
+header p {
+    margin-top: 12px;
+    color: var(--text-muted);
+}
+
+/* NAV BUTTON GRID (HOME) */
+.nav-grid {
+    justify-self: center;
+    width: 20%;
+    max-width: 1100px;
+    margin: 60px auto;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 30px;
+}
+
+.nav-grid{
+display:grid;
+grid-template-columns:repeat(auto,minmax(260px, 1fr));
+gap: 20px;
+}
+
+/* CENTER THE 4TH NAV BUTTON*/
+.nav-grid a:nth-child(4) {
+    grid-column: 1/ -1;
+    justify-self: center;
+    width: 100%;
+}
+
+/* BUTTON STYLE */
+.nav-grid a,
+.card a,
+.back {
+    display: inline-block;
+    background: linear-gradient(135deg, var(--primary), var(--secondary));
+    color: #020617;
+    padding: 16px 22px;
+    border-radius: 14px;
+    text-decoration: none;
+    font-weight: 700;
+    text-align: center;
+    box-shadow: 0 0 25px var(--border-glow);
+    transition: all 0.3s ease;
+    cursor: pointer;
+}
+
+/* HOVER EFFECT (CLICKABLE FEEL) */
+.nav-grid a:hover,
+.card a:hover,
+.back:hover {
+    transform: translateY(-6px) scale(1.03);
+    box-shadow: 0 0 45px rgba(56, 189, 248, 0.9);
+}
+
+/* GRID FOR OTHER PAGES */
+.grid {
+    width: 90%;
+    max-width: 600px;
+    margin: 50px auto;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 30px;
+}
+
+/* CARD */
+.card {
+    background: rgba(2, 6, 23, 0.9);
+    border-radius: 20px;
+    padding: 30px;
+    border: 1px solid rgba(56, 189, 248, 0.15);
+    box-shadow: inset 0 0 15px rgba(56, 189, 248, 0.08);
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 0 35px rgba(99, 102, 241, 0.4);
+}
+
+.card h3 {
+    margin-bottom: 18px;
+}
+
+/*new new
+
+/* Hide all genres */
+.genre-section {
+    display: none;
+    padding: 20px;
+}
+
+/* Show only selected genre */
+.genre-section:target {
+    display: block;
+}
+
+/* Show Action ONLY when no hash in URL */
+body:not(:has(:target)) #action {
+    display: block;
+}
+
+/* Navbar */
+.genre-nav {
+    text-align: center;
+    margin: 15px 0;
+}
+
+.genre-nav a {
+    padding: 10px 14px;
+    background: #1e2a38;
+    color: #fff;
+    text-decoration: none;
+    border-radius: 6px;
+    margin: 5px;
+    display: inline-block;
+}
+
+.genre-nav a:hover {
+    background: #3b82f6;
+}
+
+/* Grid */
+/* Grid – better spacing & proper columns */
+.yt-compact-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 24px;              /* ← yahi main spacing hai */
+    margin-top: 25px;
+    padding: 10px;
+}
+
+/* Card – thoda breathable look */
+.yt-compact-card {
+    background: #0f172a;
+    border-radius: 14px;
+    padding: 12px;
+    text-align: center;
+    text-decoration: none;
+    color: #fff;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.yt-compact-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.4);
+}
+
+/* Image – same size but centered look */
+.yt-compact-card img {
+    width: 100%;
+    height: 230px;         /* ← thodi badi height */
+    object-fit: contain;  /* ← cut nahi hogi, poori dikhegi */
+    background: #020617;  /* ← side ka ganda empty look fix */
+    border-radius: 10px;
+    padding: 6px;
+}
+
+/* Title */
+.yt-compact-card span {
+    display: block;
+    margin-top: 10px;
+    font-size: 15px;
+    line-height: 1.3;
+}
